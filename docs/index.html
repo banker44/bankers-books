@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice files · For Bankers and Finance Professionals</title>
+<meta name="description" content="Download the practice data for Pushpraj Singh's books: Python, Statistics and Machine Learning for Bankers and Finance Professionals.">
+<style>
+:root{--navy:#0d2038;--gold:#f0a81c;--ink:#14213a;--soft:#53627a;--line:#dde3ec}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--navy);color:#e8eef6;padding:44px max(5vw,16px) 40px}
+header h1{font-family:Georgia,serif;font-size:clamp(28px,4.5vw,44px);line-height:1.1;margin:0 0 10px;color:#fff;max-width:22ch}
+header p{margin:0;color:#b9c7da;max-width:62ch}
+main{padding:34px max(5vw,16px);max-width:1100px;margin:0 auto}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.book{border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start}
+.book img{width:110px;border-radius:4px;box-shadow:0 4px 14px rgba(13,32,56,.25)}
+.book h2{font-family:Georgia,serif;font-size:20px;margin:0 0 6px;line-height:1.2}
+.book p{margin:0 0 12px;color:var(--soft);font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px}
+.btn:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.soon{border-style:dashed}.ph{width:110px;height:146px;border:2px dashed #7fa3cf;border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:34px;color:#7fa3cf}
+h3{font-family:Georgia,serif;margin:36px 0 8px}
+ol{padding-left:20px}li{margin-bottom:6px}
+code{background:#f1f4f8;padding:1px 5px;border-radius:4px}
+footer{border-top:1px solid var(--line);padding:22px max(5vw,16px);color:var(--soft);font-size:14px}
+@media(max-width:420px){.book{grid-template-columns:1fr}.book img,.ph{width:96px}}
+</style></head><body>
+<header><h1>Practice files for the books</h1>
+<p>One button per book. Every file is invented practice data, made with a fixed seed so your results match the printed page. No real customer appears anywhere.</p></header>
+<main>
+<div class="books">
+ <div class="book"><img src="book1.jpg" alt="Cover of Python for Bankers and Finance Professionals"><div><h2>Book 1 · Python for Bankers</h2><p>Nothing to download: the lessons make every file. A ready copy of <code>loan_book.csv</code> is here if you prefer.</p><a class="btn" href="downloads/Book1_Python_practice_files.zip">Download Book 1 files</a></div></div>
+ <div class="book"><img src="book2.jpg" alt="Cover of Statistics for Bankers and Finance Professionals"><div><h2>Book 2 · Statistics for Bankers</h2><p>Five practice files used from Lesson 1: loans, applications, card transactions, cash demand, account opening.</p><a class="btn" href="downloads/Book2_Statistics_practice_files.zip">Download Book 2 files</a></div></div>
+ <div class="book"><div class="ph">3</div><div><h2>Book 3 · Machine Learning for Bankers</h2><p>Twenty practice files with a data card for each: loans, branches, MSME, cards, collections, AML, ATM cash, complaints, yields, images and sequences.</p><a class="btn" href="https://github.com/banker44/bankers-books/releases/download/book3-v1/Book3_ML_practice_files.zip">Download Book 3 files</a><p style="margin:10px 0 0;font-size:14px">For Lessons 31, 32 and 40, also <a href="https://github.com/banker44/bankers-books/releases/download/book3-v1/Book3_ML_deep_learning_files.zip">the deep learning files</a> (about 115 MB). <a href="https://github.com/banker44/bankers-books/tree/main/book3-machine-learning">Data cards</a>.</p></div></div>
+</div>
+<h3>After downloading</h3>
+<ol>
+ <li>Unzip the file.</li>
+ <li>Move the files into the same folder as your notebooks.</li>
+ <li>Run the check in your book's setup page. For Book 2 it prints <code>(5000, 10) default rate 5.80%</code>; for Book 3, <code>(50000, 16) bad rate 2.60%</code>.</li>
+</ol>
+<p>The full folder, scripts and licence are on <a href="https://github.com/banker44/bankers-books">GitHub</a>. Data under CC BY 4.0; code under MIT.</p>
+</main>
+<footer>Pushpraj Singh · LinkedIn: linkedin.com/in/pushpraj-singh-795357167 · Email: nikonbanker@gmail.com</footer>
+</body></html>
