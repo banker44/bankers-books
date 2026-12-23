@@ -1,4 +1,4 @@
-# Practice files for the *For Bankers and Finance Professionals* series
+# Practice files for the *Bankers and Finance Professionals* series
 
 By **Pushpraj Singh**
 
@@ -10,7 +10,7 @@ This is the companion page for the books. It holds the practice data each book u
 | --- | --- | --- |
 | 1. Python for Bankers and Finance Professionals | [`book1-python`](book1-python) | Nothing to download: Lesson 14 makes `loan_book.csv` for you. A ready-made copy is here if you would rather not type the cell. |
 | 2. Statistics for Bankers and Finance Professionals | [`book2-statistics`](book2-statistics) | Five practice files, used from Lesson 1 onwards |
-| 3. Machine Learning for Bankers and Finance Professionals | [`book3-machine-learning`](book3-machine-learning) | All 20 practice files, data cards and the scripts that made them |
+| 3. Machine Learning for Bankers and Finance Professionals (two volumes) | [`book3-machine-learning`](book3-machine-learning) | All 20 practice files, data cards and the scripts that made them |
 | 4. AI for Bankers and Finance Professionals | [`book4-ai`](book4-ai) | Planned |
 
 ## About the data
